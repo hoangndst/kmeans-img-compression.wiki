@@ -8,6 +8,10 @@ Welcome to the K means Clusters Algorithm GUI wiki.
 
 >> [Pygame's Homepage](https://www.pygame.org/)
 
+> * Install Scikit-Learn
+
+>> `pip install -U scikit-learn`
+
 > 2. Run
 
 >> `$ python gui.py`
